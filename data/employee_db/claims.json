@@ -1,0 +1,204 @@
+{
+  "claims": {
+    "LTM-CLM-260327-7234": {
+      "application_no": "LTM-CLM-260327-7234",
+      "employee_id": "LTM001",
+      "employee_name": "Arjun Mehta",
+      "insurance_company": "NIVABUPA",
+      "policy_no": "N-2024-001234",
+      "status": "UNDER_REVIEW",
+      "claim_details": {
+        "patient_name": "Arjun Mehta",
+        "hospital_name": "Apollo Hospitals",
+        "admission_date": "2024-08-10",
+        "discharge_date": "2024-08-14",
+        "diagnosis": "Acute Appendicitis Appendectomy Surgery Total",
+        "total_bill_amount": "85000",
+        "claim_type": "Cashless",
+        "room_rent_per_day": "5000"
+      },
+      "estimated_payout": 85000.0,
+      "payout_breakdown": {
+        "total_bill": 85000.0,
+        "total_deductions": 0,
+        "estimated_payout": 85000.0,
+        "deduction_breakdown": [],
+        "deductions": {},
+        "remaining_cover_after_claim": 415000.0,
+        "currency": "INR"
+      },
+      "fraud_score": 0,
+      "risk_level": "LOW",
+      "assigned_agent": {
+        "name": "Rajesh Kumar",
+        "id": "AGT001",
+        "specialization": "NIVABUPA"
+      },
+      "submitted_at": "2026-03-27T16:43:52.014718",
+      "bill_uploaded": false,
+      "created_at": "2026-03-27T16:43:52.014718",
+      "last_updated": "2026-03-27T16:43:52.014718"
+    },
+    "LTM-CLM-260327-4643": {
+      "application_no": "LTM-CLM-260327-4643",
+      "employee_id": "LTM001",
+      "employee_name": "Arjun Mehta",
+      "insurance_company": "NIVABUPA",
+      "policy_no": "N-2024-001234",
+      "status": "UNDER_REVIEW",
+      "claim_details": {
+        "claim_type": "reimbursement",
+        "patient_name": "Rohan Mehta",
+        "hospital_name": "Fortis Hospital Bangalore",
+        "admission_date": "2024-10-12",
+        "discharge_date": "2024-10-13",
+        "diagnosis": "Viral Fever with Dehydration",
+        "total_bill_amount": "18500",
+        "room_rent_per_day": "3000"
+      },
+      "estimated_payout": 18500.0,
+      "payout_breakdown": {
+        "total_bill": 18500.0,
+        "total_deductions": 0,
+        "estimated_payout": 18500.0,
+        "deduction_breakdown": [],
+        "deductions": {},
+        "remaining_cover_after_claim": 481500.0,
+        "currency": "INR"
+      },
+      "fraud_score": 0,
+      "risk_level": "LOW",
+      "assigned_agent": {
+        "name": "Rajesh Kumar",
+        "id": "AGT001",
+        "specialization": "NIVABUPA"
+      },
+      "submitted_at": "2026-03-27T16:50:09.536137",
+      "bill_uploaded": false,
+      "created_at": "2026-03-27T16:50:09.536137",
+      "last_updated": "2026-03-27T16:50:09.536137"
+    },
+    "LTM-CLM-260327-9171": {
+      "application_no": "LTM-CLM-260327-9171",
+      "employee_id": "LTM001",
+      "employee_name": "Arjun Mehta",
+      "insurance_company": "NIVABUPA",
+      "policy_no": "N-2024-001234",
+      "status": "UNDER_REVIEW",
+      "claim_details": {
+        "patient_name": "Arjun Mehta",
+        "hospital_name": "Apollo Hospitals",
+        "admission_date": "2024-08-10",
+        "discharge_date": "2024-08-14",
+        "diagnosis": "Acute Appendicitis Appendectomy Surgery Total",
+        "total_bill_amount": "85000",
+        "claim_type": "Cashless",
+        "room_rent_per_day": "5000"
+      },
+      "estimated_payout": 85000.0,
+      "payout_breakdown": {
+        "total_bill": 85000.0,
+        "total_deductions": 0,
+        "estimated_payout": 85000.0,
+        "deduction_breakdown": [],
+        "deductions": {},
+        "remaining_cover_after_claim": 415000.0,
+        "currency": "INR"
+      },
+      "fraud_score": 0,
+      "risk_level": "LOW",
+      "assigned_agent": {
+        "name": "Rajesh Kumar",
+        "id": "AGT001",
+        "specialization": "NIVABUPA"
+      },
+      "submitted_at": "2026-03-27T17:09:08.295786",
+      "bill_uploaded": false,
+      "created_at": "2026-03-27T17:09:08.295786",
+      "last_updated": "2026-03-27T17:09:08.295786"
+    },
+    "LTM-CLM-260327-3871": {
+      "application_no": "LTM-CLM-260327-3871",
+      "employee_id": "LTM002",
+      "employee_name": "Sneha Patil",
+      "insurance_company": "STAR-HEALTH",
+      "policy_no": "S-2024-005678",
+      "status": "UNDER_REVIEW",
+      "claim_details": {
+        "patient_name": "Rohan Mehta",
+        "hospital_name": "Fortis Hospital Bangalore",
+        "admission_date": "2024-10-12",
+        "discharge_date": "2024-10-13",
+        "diagnosis": "Viral Fever with Dehydration",
+        "total_bill_amount": "18500",
+        "claim_type": "Reimbursement",
+        "room_rent_per_day": "3000",
+        "raw_text_preview": "Fortis Hospital\nHOSPITAL BILL\n154/9, Bannerghatta Road, Bengaluru \u2013 560076, Karnataka\nHospital Reg No: KA/HOS/2007/0883 | GSTIN: 29AABCH1234M1Z5 | Tel: 080-4000-5000\nBill No:\nAPL/2024/202410/01013\nBill Date:\n2024-10-14\nAdmission:\n2024-10-12\nDischarge:\n2024-10-14\nWard / Room:\nGeneral Ward\nDays:\n2\nPATIENT DETAILS\nINSURANCE DETAILS\nName:\nSneha Patil\nInsurer:\nSTAR-HEALTH\nAge / Gender:\n29 yrs / Female\nPolicy No:\nS-2024-005678\nEmployee ID:\nLTM002\nClaim Type:\nReimbursement\nDoctor:\nDr. Suresh Kumar (Gen"
+      },
+      "estimated_payout": 14800.0,
+      "payout_breakdown": {
+        "total_bill": 18500.0,
+        "total_deductions": 3700.0,
+        "estimated_payout": 14800.0,
+        "deduction_breakdown": [
+          "Star Health non-network co-payment (20%): \u20b93,700.00"
+        ],
+        "deductions": {
+          "co_payment": 3700.0
+        },
+        "remaining_cover_after_claim": 285200.0,
+        "currency": "INR"
+      },
+      "fraud_score": 0,
+      "risk_level": "LOW",
+      "assigned_agent": {
+        "name": "Sunita Sharma",
+        "id": "AGT002",
+        "specialization": "STAR-HEALTH"
+      },
+      "submitted_at": "2026-03-27T17:13:21.404677",
+      "bill_uploaded": true,
+      "created_at": "2026-03-27T17:13:21.404677",
+      "last_updated": "2026-03-27T17:13:21.404677"
+    },
+    "LTM-CLM-260328-5906": {
+      "application_no": "LTM-CLM-260328-5906",
+      "employee_id": "LTM001",
+      "employee_name": "Arjun Mehta",
+      "insurance_company": "NIVABUPA",
+      "policy_no": "N-2024-001234",
+      "status": "UNDER_REVIEW",
+      "claim_details": {
+        "patient_name": "Arjun Mehta",
+        "hospital_name": "Apollo Hospitals",
+        "admission_date": "2024-08-10",
+        "discharge_date": "2024-08-14",
+        "diagnosis": "Acute Appendicitis Appendectomy Surgery Total",
+        "total_bill_amount": "85000",
+        "claim_type": "Cashless",
+        "room_rent_per_day": "5000"
+      },
+      "estimated_payout": 85000.0,
+      "payout_breakdown": {
+        "total_bill": 85000.0,
+        "total_deductions": 0,
+        "estimated_payout": 85000.0,
+        "deduction_breakdown": [],
+        "deductions": {},
+        "remaining_cover_after_claim": 415000.0,
+        "currency": "INR"
+      },
+      "fraud_score": 15,
+      "risk_level": "LOW",
+      "assigned_agent": {
+        "name": "Rajesh Kumar",
+        "id": "AGT001",
+        "specialization": "NIVABUPA"
+      },
+      "submitted_at": "2026-03-28T14:25:08.012168",
+      "bill_uploaded": false,
+      "created_at": "2026-03-28T14:25:08.012168",
+      "last_updated": "2026-03-28T14:25:08.012168"
+    }
+  }
+}

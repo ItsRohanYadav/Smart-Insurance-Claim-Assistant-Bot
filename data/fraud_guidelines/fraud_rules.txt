@@ -1,0 +1,24 @@
+LTM INSURANCE FRAUD DETECTION GUIDELINES
+
+FRAUD INDICATORS - HIGH ALERT:
+- Bill amounts exactly at policy limit
+- Hospitalization during first 30 days of policy (initial waiting period)
+- Claims for excluded conditions
+- Multiple claims in short duration (more than 3 in 6 months)
+- Same hospital/doctor pattern repeatedly without medical justification
+- Bills without proper hospital letterhead or registration number
+- Discharge summary inconsistent with bills
+- Diagnosis doesn't match the treatment provided
+- Inflated room rent entries
+
+FRAUD SCORING:
+Score 0-30: LOW RISK - Normal processing
+Score 31-60: MEDIUM RISK - Enhanced scrutiny
+Score 61-100: HIGH RISK - Field verification + management review
+
+FRAUD PREVENTION RULES:
+1. All bills must match hospital's tax invoice format
+2. Hospital must be registered with state health authorities
+3. Doctor treating must be registered with MCI/NMC
+4. Diagnostic reports must have lab NABL accreditation
+5. Pharmacy bills must have valid GST number

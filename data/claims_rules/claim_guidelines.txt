@@ -1,0 +1,36 @@
+LTM INSURANCE CLAIM PROCESSING GUIDELINES
+
+CLAIM TYPES:
+1. PLANNED HOSPITALIZATION - Pre-authorization mandatory 48 hours before admission
+2. EMERGENCY HOSPITALIZATION - Intimation to insurer within 24 hours of admission
+3. DAY CARE PROCEDURE - Pre-authorization required, minimum 2 hours stay
+4. REIMBURSEMENT CLAIM - For non-network hospitals, submit within 15-20 days
+
+MANDATORY DOCUMENTS:
+- Filled and signed claim form
+- Original hospital discharge summary
+- Original itemized hospital bill
+- Original payment receipts
+- Doctor's prescription for medicines
+- Diagnostic test reports (original)
+- Cancelled cheque
+- Policy document copy
+
+DEDUCTIONS THAT MAY APPLY:
+1. Co-payment (Star Health non-network: 20%)
+2. Room rent excess - if room exceeds limit, proportionate deduction applies to all bills
+3. Non-medical items (toiletries, food for attendant)
+4. Excluded conditions and waiting period conditions
+
+PAYOUT CALCULATION:
+Estimated Payout = Total Bill - Room Rent Excess Deductions - Co-payment - Non-covered items
+
+CLAIM STATUS CODES:
+UNDER_REVIEW - Claim received, under initial review
+DOCS_PENDING - Additional documents required
+APPROVED - Claim approved, payment initiated
+PARTIAL_APPROVED - Partial amount approved with reason
+REJECTED - Claim rejected with reason
+PAYMENT_PROCESSED - Payment sent to bank account
+
+LTM HR Insurance: hr-insurance@ltm.com | 080-4001-5000 Ext 2034
